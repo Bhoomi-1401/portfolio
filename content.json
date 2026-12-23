@@ -371,7 +371,7 @@
         "category": "ai,db",
         "categoryLabel": "★ Flagship · 2026 · MCP + RAG + Postgres",
         "title": "KhaataOS: Hinglish Credit Ledger Assistant",
-        "description": "Turns everyday Hinglish shopkeeper entries (\"ramesh ne 700 liye kl, diwali tak dega\") into verified Neon PostgreSQL ledger records — with user confirmation before saving, payment splitting, due-date WhatsApp reminders, a read-only MCP tool-calling agent, and semantic RAG search over customer notes.\n\nEngineering decisions: dates and festival names are resolved deterministically in Python instead of the LLM; the Sawaal Q&A agent reads the ledger exclusively through read-only MCP tools (khaata_server.py); customer note retrieval uses multilingual-e5-small embeddings with LLM answer-grounding checks; and 4 test scripts cover extraction, Q&A, retrieval, and grounding.",
+        "description": "Problem: Shopkeepers track credit (udhaar) in informal Hinglish messages that are slow to log into structured ledgers and risky for unguarded LLM prompts.\n\nApproach: Built with Streamlit, Neon PostgreSQL, and NVIDIA Nemotron with user confirmation before saving. Python resolves dates and festivals instead of the LLM, a read-only MCP server (khaata_server.py) answers ledger questions, and multilingual-e5-small RAG searches customer notes with answer-grounding checks. Result: Deployed live on Streamlit Cloud with payment splitting, due-date WhatsApp reminders, a restore bin, and 4 test scripts for extraction, Q&A, retrieval, and grounding.",
         "tags": [
           "Python",
           "Streamlit",
@@ -406,7 +406,7 @@
         "category": "ml,db",
         "categoryLabel": "2025 – 2026 · NLP & Anomaly Detection",
         "title": "SocialPulse Brand Intelligence System",
-        "description": "Collected 500,000 Google Play reviews across 10 Indian brands (475,220 after cleaning) to analyze sentiment, cluster brand performance, and flag negative-sentiment spikes.\n\nBuilt with TF-IDF + Naive Bayes (94% test accuracy), K-Means brand clustering, and Isolation Forest anomaly detection — deployed live on Streamlit.",
+        "description": "Problem: Tracking real customer sentiment and spotting sudden negative spikes across Indian consumer apps is hard to do manually.\n\nApproach: Scraped Google Play reviews across 10 Indian brands, trained a TF-IDF + Naive Bayes sentiment classifier, clustered brands with K-Means, and flagged negative-sentiment spikes using Isolation Forest. Result: Collected 500,000 reviews (475,220 after cleaning), achieved 94% test accuracy on sentiment classification, and deployed an interactive Streamlit dashboard live.",
         "tags": [
           "Python",
           "Scikit-learn",
@@ -437,7 +437,7 @@
         "category": "ml",
         "categoryLabel": "2025 · Classification Benchmarking",
         "title": "Insurance Premium Predictor",
-        "description": "Benchmarked 13 classifiers on 1,338 health and lifestyle records to predict Low, Medium, or High insurance risk tiers.\n\nEngineered a smoker_obese interaction feature; SVM and Stacking tied at 91.04% test accuracy. Deployed live on Streamlit.",
+        "description": "Problem: Categorizing insurance applicants into Low, Medium, or High risk tiers from health and lifestyle attributes.\n\nApproach: Engineered a smoker_obese interaction feature on 1,338 records and benchmarked 13 classification algorithms head-to-head. Result: SVM and Stacking reached 91.04% test accuracy (highest of 13 models), deployed live on Streamlit.",
         "tags": [
           "Python",
           "Scikit-learn",
@@ -467,7 +467,7 @@
         "category": "ml",
         "categoryLabel": "2025 · FinTech ML Web App",
         "title": "CreditWise Loan Approval System",
-        "description": "Compared Logistic Regression, KNN, and Naive Bayes across 1,000 applicant records to predict loan approvals.\n\nDeployed the top-performing Naive Bayes model (86.5% accuracy) as an interactive Streamlit app with a Plotly eligibility gauge.",
+        "description": "Problem: Predicting loan approval outcomes consistently from credit score, income, savings, and debt-to-income ratio.\n\nApproach: Compared Logistic Regression, KNN, and Naive Bayes across 1,000 applicant records and added an interactive form with a Plotly eligibility gauge. Result: Deployed Naive Bayes (86.5% accuracy) live on Streamlit Cloud.",
         "tags": [
           "Python",
           "Pandas",
@@ -497,7 +497,7 @@
         "category": "db",
         "categoryLabel": "2025 · SQL CTEs & Power BI",
         "title": "IPL Business Intelligence Dashboard",
-        "description": "Analyzed 278,000+ ball-by-ball records from 17 IPL seasons using SQL CTEs, window functions, and Python.\n\nBuilt an interactive Power BI dashboard surfacing win rates, toss impact, and player KPIs.",
+        "description": "Problem: Turning 17 seasons of raw IPL match and ball-by-ball records into clear team and player performance insights.\n\nApproach: Cleaned and queried 278,000+ ball-by-ball records (1,169 matches) using Python, SQLite CTEs, and window functions, then modeled KPIs in Power BI. Result: Delivered an interactive dashboard covering win rates, toss impact, and player leaderboards across 17 seasons.",
         "tags": [
           "Python",
           "SQL",
