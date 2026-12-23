@@ -1,66 +1,21 @@
-# Bhoomi Thakur | AI Engineer Portfolio
+# Bhoomi Thakur — AI Engineer Portfolio
 
-A modern, interactive 3D animated portfolio website built with Next.js, Three.js, Framer Motion, and GSAP.
+Production portfolio built with zero build step (vanilla HTML/CSS/JS, Three.js neural backdrop, GSAP ScrollTrigger, Lenis smooth scroll), driven by [content.json](content.json) with an embedded fallback inside [index.html](index.html) so it renders both over HTTP and when opened directly.
 
-## 🚀 Live Demo
+## Highlighted Work
+- **Experience:** Artificial Intelligence Intern, **Bloomdreams Pvt Ltd** (`Sep 2026 – Present`)
+- **Flagship Project:** **KhaataOS** — Hinglish Credit Ledger Assistant (Python · Streamlit · Neon PostgreSQL · MCP · NVIDIA Nemotron · `sentence-transformers` RAG)
+- **Additional Projects:** SocialPulse Brand Intelligence System, Insurance Premium Predictor, CreditWise Loan Approval System, IPL Business Intelligence Dashboard
+- **Certifications:** Microsoft Azure Fundamentals (`AZ-900`), Google Cloud Engineering Certificate, Samatrix Consulting Pvt. Ltd.
 
-[https://portfolio-seven-drab-98.vercel.app](https://portfolio-seven-drab-98.vercel.app)
-
-## 👩‍💻 About Me
-
-I'm Bhoomi Thakur, a 3rd year AI Engineering student at SAGE University, Indore. Passionate about Machine Learning, Data Analysis and building intelligent systems using Python, SQL, and Power BI.
-
-## 🛠 Tech Stack
-
-- **Framework:** Next.js 16
-- **3D Graphics:** Three.js, React Three Fiber, React Three Drei
-- **Styling:** Tailwind CSS
-- **Animations:** Framer Motion, GSAP
-- **UI Components:** React Icons, React Type Animation
-- **Smooth Scrolling:** Lenis, Locomotive Scroll
-
-## 💼 Projects
-
-### CreditWise Loan System
-A machine learning web app that predicts loan approvals using classification algorithms.
-- **Tech:** Python, Scikit-learn, Machine Learning, Pandas, EDA
-- **GitHub:** [View Project](https://github.com/Bhoomi-1401/creditwise-loan-system)
-
-### IPL Business Intelligence Analysis
-End-to-end IPL Performance Analytics and Forecasting Dashboard.
-- **Tech:** Python, SQL, Power BI, Data Analysis
-- **GitHub:** [View Project](https://github.com/Bhoomi-1401/IPL-Business-Intelligence-Analysis)
-
-## 🧠 Skills
-
-- Python | SQL | Power BI
-- Machine Learning | EDA | Pandas | NumPy
-- Scikit-learn | TensorFlow | Matplotlib
-- Git | GitHub | Jupyter | VS Code
-
-## 📦 Installation
-
-1. Clone the repository:
-```bash
-git clone https://github.com/Bhoomi-1401/portfolio.git
-cd portfolio
+## Preview Locally
+```powershell
+cd d:\bloomdreams_reels_skillset\portfolio
+npx --yes serve .
 ```
 
-2. Install dependencies:
-```bash
-npm install
-```
+## Enable Direct Resume PDF Download
+Drop your PDF into this folder as `Bhoomi_Thakur_Resume.pdf`, then set `"fileUrl": "./Bhoomi_Thakur_Resume.pdf"` inside `resume` in `content.json`. (Remember to also refresh the embedded fallback `<script id="portfolio-data">` in `index.html` if you open `index.html` directly from disk.)
 
-3. Run the development server:
-```bash
-npm run dev
-```
-
-4. Open [http://localhost:3000](http://localhost:3000) in your browser.
-
-## 📬 Contact
-
-- **GitHub:** [Bhoomi-1401](https://github.com/Bhoomi-1401)
-- **LinkedIn:** [Bhoomi Thakur](https://www.linkedin.com/in/bhoomi-thakur-0301aa330/)
-- **Email:** bhoomi.thakur168@gmail.com
-
+## Deploy
+Push this folder to GitHub (`Bhoomi-1401/portfolio`) for automatic **Vercel** deployment or enable **GitHub Pages** (`main` / `/ (root)`).
